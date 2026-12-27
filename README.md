@@ -17,3 +17,4 @@ Python, aiogram 3, SQLite
 2. `pip install -r requirements.txt`
 3. Create `.env` with `BOT_TOKEN=...` and `OWNER_ID=...`
 4. `python main.py`
+
